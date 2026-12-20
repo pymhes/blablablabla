@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explore — Makenai</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="brand" href="landing.html" aria-label="Makenai home"><span class="brand-mark" aria-hidden="true">M</span>Makenai</a>
+    <nav class="site-nav" aria-label="Primary navigation"><a href="landing.html#vision">Vision</a><a href="landing.html#ecosystem">Ecosystem</a><a href="explore.html" aria-current="page">Explore</a><a href="brand.html">Brand</a></nav>
+    <div class="header-actions"><a class="btn btn-sm" href="https://github.com/pymhes/makenai" rel="noreferrer">GitHub ↗</a><a class="btn btn-sm" href="#">Sign in</a><a class="btn btn-primary btn-sm" href="#">Start a community</a></div>
+    <button class="btn btn-sm menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-navigation">Menu</button>
+  </div>
+  <nav class="mobile-nav" id="mobile-navigation" hidden aria-label="Mobile navigation"><a href="landing.html#vision">Vision</a><a href="landing.html#ecosystem">Ecosystem</a><a href="explore.html">Explore</a><a href="brand.html">Brand</a><a class="btn btn-primary" href="#">Start a community</a></nav>
+</header>
+<main id="main-content">
+<div class="page-head">
+  <span class="section-kicker">Phase 2 preview · <span class="demo-flag">örnek içerik</span></span>
+  <h1 class="page-title">Explore <span class="hl">communities.</span></h1>
+  <p class="page-sub">Browse the ecosystem by category. Every community is public, searchable and built together. Category counts below are demo data.</p>
+</div>
+<form class="search-row" role="search" aria-label="Search communities">
+  <input class="search-input" type="search" placeholder="Search communities, topics, people…" aria-label="Search communities">
+  <button class="btn btn-primary" type="submit">Search</button>
+</form>
+<div class="explore-wrap">
+  <div class="featured-row">
+    <a class="feat-card feat-uv sym-on-uv" href="community.html">
+      <span class="sym-label" style="color:var(--bone)"><svg class="sym sym-community" viewBox="0 0 24 24" aria-hidden="true" style="font-size:26px"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg> Featured · Public</span>
+      <h2>Open Source</h2>
+      <p>Building in the open. Sharing knowledge, tools and ideas without unnecessary barriers.</p>
+      <span class="cat-count" style="color:var(--bone)">Demo: 12 communities · 340 members</span>
+    </a>
+    <a class="feat-card feat-lime" href="#">
+      <span class="sym-label"><svg class="sym sym-idea" viewBox="0 0 24 24" aria-hidden="true" style="font-size:26px"><path d="M12 3 L22 21 H2 Z" fill="currentColor" stroke="#191623" stroke-width="1.5"/></svg> Featured · Public</span>
+      <h2>AI &amp; Machine Learning</h2>
+      <p>Accessible AI, explored by its creators. Research notes, experiments and honest discussion.</p>
+      <span class="cat-count">Demo: 9 communities · 285 members</span>
+    </a>
+  </div>
+  <h2 style="font-family:var(--font-display);font-size:22px;text-transform:uppercase;margin:0 0 14px">All categories</h2>
+  <ul class="cat-list">
+    <li><span aria-hidden="true"><svg class="sym sym-community" viewBox="0 0 24 24" style="font-size:24px"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg></span><span class="cat-name"><a href="community.html">Open Source</a></span><span class="cat-count">12 communities · 340 members</span><a class="id-chip cat-join" href="community.html">Open</a></li>
+    <li><span aria-hidden="true"><svg class="sym sym-idea" viewBox="0 0 24 24" style="font-size:24px"><path d="M12 3 L22 21 H2 Z" fill="currentColor" stroke="#191623" stroke-width="1.5"/></svg></span><span class="cat-name"><a href="#">AI &amp; Machine Learning</a></span><span class="cat-count">9 · 285 members</span><a class="id-chip cat-join" href="#">Open</a></li>
+    <li><span aria-hidden="true"><svg class="sym sym-project" viewBox="0 0 24 24" style="font-size:24px"><rect x="6" y="6" width="12" height="12" transform="rotate(45 12 12)" fill="currentColor" stroke="#191623" stroke-width="1.5"/></svg></span><span class="cat-name"><a href="#">Web Development</a></span><span class="cat-count">14 · 512 members</span><a class="id-chip cat-join" href="#">Open</a></li>
+    <li><span aria-hidden="true"><svg class="sym sym-project" viewBox="0 0 24 24" style="font-size:24px"><rect x="6" y="6" width="12" height="12" transform="rotate(45 12 12)" fill="currentColor" stroke="#191623" stroke-width="1.5"/></svg></span><span class="cat-name"><a href="#">Mobile</a></span><span class="cat-count">5 · 120 members</span><a class="id-chip cat-join" href="#">Open</a></li>
+    <li><span aria-hidden="true"><svg class="sym sym-project" viewBox="0 0 24 24" style="font-size:24px"><rect x="6" y="6" width="12" height="12" transform="rotate(45 12 12)" fill="currentColor" stroke="#191623" stroke-width="1.5"/></svg></span><span class="cat-name"><a href="#">Data</a></span><span class="cat-count">4 · 96 members</span><a class="id-chip cat-join" href="#">Open</a></li>
+    <li><span aria-hidden="true"><svg class="sym sym-community" viewBox="0 0 24 24" style="font-size:24px"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg></span><span class="cat-name"><a href="#">DevOps &amp; Cloud</a></span><span class="cat-count">6 · 150 members</span><a class="id-chip cat-join" href="#">Open</a></li>
+    <li><span aria-hidden="true"><svg class="sym sym-community" viewBox="0 0 24 24" style="font-size:24px"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg></span><span class="cat-name"><a href="#">Security</a></span><span class="cat-count">3 · 74 members</span><a class="id-chip cat-join" href="#">Open</a></li>
+    <li><span aria-hidden="true"><svg class="sym sym-idea" viewBox="0 0 24 24" style="font-size:24px"><path d="M12 3 L22 21 H2 Z" fill="currentColor" stroke="#191623" stroke-width="1.5"/></svg></span><span class="cat-name"><a href="#">Design</a></span><span class="cat-count">5 · 130 members</span><a class="id-chip cat-join" href="#">Open</a></li>
+    <li><span aria-hidden="true"><svg class="sym sym-people" viewBox="0 0 24 24" style="font-size:24px"><circle cx="12" cy="12" r="9" fill="currentColor" stroke="#191623" stroke-width="1.5"/></svg></span><span class="cat-name"><a href="#">Education</a></span><span class="cat-count">7 · 210 members</span><a class="id-chip cat-join" href="#">Open</a></li>
+    <li><span aria-hidden="true"><svg class="sym sym-people" viewBox="0 0 24 24" style="font-size:24px"><circle cx="12" cy="12" r="9" fill="currentColor" stroke="#191623" stroke-width="1.5"/></svg></span><span class="cat-name"><a href="#">Hardware &amp; IoT</a></span><span class="cat-count">3 · 66 members</span><a class="id-chip cat-join" href="#">Open</a></li>
+    <li><span aria-hidden="true"><svg class="sym sym-idea" viewBox="0 0 24 24" style="font-size:24px"><path d="M12 3 L22 21 H2 Z" fill="currentColor" stroke="#191623" stroke-width="1.5"/></svg></span><span class="cat-name"><a href="#">Other</a></span><span class="cat-count">2 · 40 members</span><a class="id-chip cat-join" href="#">Open</a></li>
+  </ul>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <span class="footer-tagline">Build. Contribute. Never Give Up.</span>
+    <span class="copyright">© 2026 Makenai. Early development.</span>
+  </div>
+</footer>
+<script src="../shared/menu.js"></script>
+</body>
+</html>
