@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Community card states — Makenai</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
+<script src="theme.js"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="brand" href="landing.html" aria-label="Makenai home"><span class="brand-mark" aria-hidden="true">M</span>Makenai</a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="landing.html#vision">Vision</a><a href="landing.html#ecosystem">Ecosystem</a><a href="landing.html#product">Product</a><a href="explore.html">Explore</a><a href="brand.html">Brand</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-sm" href="https://github.com/pymhes/makenai" rel="noreferrer">GitHub ↗</a>
+      <a class="btn btn-sm" href="#">Sign in</a>
+      <a class="btn btn-primary btn-sm" href="#">Create account</a>
+    </div>
+    <button class="btn btn-sm theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode">
+      <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M12 3 A9 9 0 0 0 12 21 Z" fill="currentColor"/></svg>
+      <span data-theme-label>Dark</span>
+    </button>
+    <button class="btn btn-sm menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-navigation">Menu</button>
+  </div>
+  <nav class="mobile-nav" id="mobile-navigation" hidden aria-label="Mobile navigation">
+    <a href="landing.html#vision">Vision</a><a href="landing.html#ecosystem">Ecosystem</a><a href="landing.html#product">Product</a><a href="explore.html">Explore</a><a href="brand.html">Brand</a>
+    <a class="btn btn-primary" href="#">Create account</a>
+  </nav>
+</header>
+<main id="main-content">
+<div class="page-head explore-head">
+  <span class="section-kicker">Explore 2.2 · Card reference · Sample data</span>
+  <h1 class="page-title">Community <span class="hl">card states.</span></h1>
+  <p class="page-sub">Static design reference for the Standard, Featured and Compact community cards. Actions on this page are inert previews — use <a href="explore.html">Explore</a> for the live prototype interactions (search, topic filter, sorting, Load more and the prototype Join note).</p>
+</div>
+
+<div class="ref-wrap">
+  <section class="ref-section" aria-labelledby="ref-standard-h">
+    <span class="section-kicker">Standard</span>
+    <h2 id="ref-standard-h">Standard card</h2>
+    <p class="ref-intro">Primary Explore grid card. Community hexagon is the primary symbol; Public is text + symbol, never colour alone. All content is sample data.</p>
+    <div class="ref-grid">
+      <div class="ref-item">
+        <p class="ref-label">Default · custom cover</p>
+        <article class="ccard" aria-labelledby="ref-default-title">
+          <div class="ccard-cover cover-open-source" role="img" aria-label="Geometric cover for Open Source">
+            <span class="cover-hex" aria-hidden="true"></span>
+            <span class="cover-tile" aria-hidden="true"></span>
+          </div>
+          <div class="ccard-body">
+            <div class="ccard-top">
+              <span class="ccard-icon icon-lime" aria-hidden="true">OS</span>
+              <div class="ccard-title-wrap">
+                <h3 id="ref-default-title">Open Source</h3>
+                <p class="ccard-handle">@open-source</p>
+              </div>
+            </div>
+            <div class="ccard-badges">
+              <span class="vis-badge"><svg class="sym sym-community" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg> Public</span>
+              <span class="sample-chip">Sample</span>
+            </div>
+            <p class="ccard-desc">Building in the open. Sharing knowledge, tools and ideas without unnecessary barriers.</p>
+            <ul class="topic-tags" aria-label="Topics"><li>Open Source</li><li>Community</li><li>Tools</li></ul>
+            <div class="ccard-meta">
+              <span class="ccard-meta-item"><svg class="sym sym-people" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="currentColor" style="stroke:var(--ink);stroke-width:1.5"/></svg>340 members</span>
+              <span class="ccard-meta-item">Active Dec 18</span>
+            </div>
+            <div class="ccard-actions">
+              <span class="btn btn-primary btn-sm" aria-disabled="true">View community</span>
+              <span class="btn btn-sm" aria-disabled="true">Join</span>
+            </div>
+          </div>
+        </article>
+        <p class="ref-note">Custom geometric cover, full metadata, 3 topics.</p>
+      </div>
+
+      <div class="ref-item">
+        <p class="ref-label">Missing cover · geometric fallback</p>
+        <article class="ccard" aria-labelledby="ref-fallback-title">
+          <div class="ccard-cover cover-fallback-1" role="img" aria-label="Geometric fallback cover for Web Performance Club">
+            <span class="cover-hex" aria-hidden="true"></span>
+            <span class="cover-tile" aria-hidden="true"></span>
+          </div>
+          <div class="ccard-body">
+            <div class="ccard-top">
+              <span class="ccard-icon icon-lime" aria-hidden="true">WP</span>
+              <div class="ccard-title-wrap">
+                <h3 id="ref-fallback-title">Web Performance Club</h3>
+                <p class="ccard-handle">@web-performance</p>
+              </div>
+            </div>
+            <div class="ccard-badges">
+              <span class="vis-badge"><svg class="sym sym-community" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg> Public</span>
+              <span class="sample-chip">Sample</span>
+            </div>
+            <p class="ccard-desc">Faster pages, measured honestly. Core Web Vitals, tooling and field data.</p>
+            <ul class="topic-tags" aria-label="Topics"><li>Web</li><li>Performance</li><li>Tooling</li></ul>
+            <div class="ccard-meta">
+              <span class="ccard-meta-item"><svg class="sym sym-people" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="currentColor" style="stroke:var(--ink);stroke-width:1.5"/></svg>198 members</span>
+              <span class="ccard-meta-item">Active Dec 17</span>
+            </div>
+            <div class="ccard-actions">
+              <span class="btn btn-primary btn-sm" aria-disabled="true">View community</span>
+              <span class="btn btn-sm" aria-disabled="true">Join</span>
+            </div>
+          </div>
+        </article>
+        <p class="ref-note">Same card height; fallback uses an intentional geometric composition.</p>
+      </div>
+
+      <div class="ref-item">
+        <p class="ref-label">Long name · long description · many topics</p>
+        <article class="ccard" aria-labelledby="ref-long-title">
+          <div class="ccard-cover cover-fallback-2" role="img" aria-label="Geometric fallback cover for Open Source Maintainers">
+            <span class="cover-hex" aria-hidden="true"></span>
+            <span class="cover-tile" aria-hidden="true"></span>
+          </div>
+          <div class="ccard-body">
+            <div class="ccard-top">
+              <span class="ccard-icon icon-uv" aria-hidden="true">OM</span>
+              <div class="ccard-title-wrap">
+                <h3 id="ref-long-title">Open Source Maintainers</h3>
+                <p class="ccard-handle">@open-source-maintainers</p>
+              </div>
+            </div>
+            <div class="ccard-badges">
+              <span class="vis-badge"><svg class="sym sym-community" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg> Public</span>
+              <span class="sample-chip">Sample</span>
+            </div>
+            <p class="ccard-desc">Sharing the unglamorous work of issue triage, release notes, contributor onboarding and saying no with care.</p>
+            <ul class="topic-tags" aria-label="Topics"><li>Open Source</li><li>Maintainership</li><li>Community</li><li class="topic-more" aria-label="2 more topics">+2</li></ul>
+            <div class="ccard-meta">
+              <span class="ccard-meta-item"><svg class="sym sym-people" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="currentColor" style="stroke:var(--ink);stroke-width:1.5"/></svg>73 members</span>
+              <span class="ccard-meta-item">Active Dec 19</span>
+            </div>
+            <div class="ccard-actions">
+              <span class="btn btn-primary btn-sm" aria-disabled="true">View community</span>
+              <span class="btn btn-sm" aria-disabled="true">Join</span>
+            </div>
+          </div>
+        </article>
+        <p class="ref-note">Wraps without overflow; description clamped to 3 lines; 5 topics → 3 + “+2”.</p>
+      </div>
+
+      <div class="ref-item">
+        <p class="ref-label">Missing optional metadata</p>
+        <article class="ccard" aria-labelledby="ref-missing-title">
+          <div class="ccard-cover cover-fallback-3" role="img" aria-label="Geometric fallback cover for Quiet Makers">
+            <span class="cover-hex" aria-hidden="true"></span>
+            <span class="cover-tile" aria-hidden="true"></span>
+          </div>
+          <div class="ccard-body">
+            <div class="ccard-top">
+              <span class="ccard-icon icon-ink" aria-hidden="true">QM</span>
+              <div class="ccard-title-wrap">
+                <h3 id="ref-missing-title">Quiet Makers</h3>
+                <p class="ccard-handle">@quiet-makers</p>
+              </div>
+            </div>
+            <div class="ccard-badges">
+              <span class="vis-badge"><svg class="sym sym-community" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg> Public</span>
+              <span class="sample-chip">Sample</span>
+            </div>
+            <p class="ccard-desc ccard-desc--empty">No description yet.</p>
+            <p class="ccard-empty-note">New community — details are still being added.</p>
+            <div class="ccard-actions">
+              <span class="btn btn-primary btn-sm" aria-disabled="true">View community</span>
+              <span class="btn btn-sm" aria-disabled="true">Join</span>
+            </div>
+          </div>
+        </article>
+        <p class="ref-note">No description, topics, member count or activity — actions stay reachable.</p>
+      </div>
+
+      <div class="ref-item">
+        <p class="ref-label">Hover preview (static)</p>
+        <article class="ccard is-hover" aria-labelledby="ref-hover-title">
+          <div class="ccard-cover cover-design" role="img" aria-label="Geometric cover for Design Systems Guild">
+            <span class="cover-hex" aria-hidden="true"></span>
+            <span class="cover-tile" aria-hidden="true"></span>
+          </div>
+          <div class="ccard-body">
+            <div class="ccard-top">
+              <span class="ccard-icon icon-coral" aria-hidden="true">DS</span>
+              <div class="ccard-title-wrap">
+                <h3 id="ref-hover-title">Design Systems Guild</h3>
+                <p class="ccard-handle">@design-systems</p>
+              </div>
+            </div>
+            <div class="ccard-badges">
+              <span class="vis-badge"><svg class="sym sym-community" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg> Public</span>
+              <span class="sample-chip">Sample</span>
+            </div>
+            <p class="ccard-desc">Tokens, components and the messy human work of keeping interfaces consistent.</p>
+            <ul class="topic-tags" aria-label="Topics"><li>Design</li><li>Frontend</li><li>Accessibility</li></ul>
+            <div class="ccard-meta">
+              <span class="ccard-meta-item"><svg class="sym sym-people" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="currentColor" style="stroke:var(--ink);stroke-width:1.5"/></svg>412 members</span>
+              <span class="ccard-meta-item">Active Dec 20</span>
+            </div>
+            <div class="ccard-actions">
+              <span class="btn btn-primary btn-sm" aria-disabled="true">View community</span>
+              <span class="btn btn-sm" aria-disabled="true">Join</span>
+            </div>
+          </div>
+        </article>
+        <p class="ref-note">2px lift + 6px offset shadow. Disabled under prefers-reduced-motion.</p>
+      </div>
+
+      <div class="ref-item">
+        <p class="ref-label">Focus-visible + pressed previews (static)</p>
+        <article class="ccard" aria-labelledby="ref-focus-title">
+          <div class="ccard-cover cover-ai" role="img" aria-label="Geometric cover for AI and Machine Learning">
+            <span class="cover-hex" aria-hidden="true"></span>
+            <span class="cover-tile" aria-hidden="true"></span>
+          </div>
+          <div class="ccard-body">
+            <div class="ccard-top">
+              <span class="ccard-icon icon-uv" aria-hidden="true">AI</span>
+              <div class="ccard-title-wrap">
+                <h3 id="ref-focus-title">AI &amp; Machine Learning</h3>
+                <p class="ccard-handle">@ai-ml</p>
+              </div>
+            </div>
+            <div class="ccard-badges">
+              <span class="vis-badge"><svg class="sym sym-community" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg> Public</span>
+              <span class="sample-chip">Sample</span>
+            </div>
+            <p class="ccard-desc">Accessible AI, explored by its creators. Research notes, experiments and honest discussion.</p>
+            <ul class="topic-tags" aria-label="Topics"><li>AI</li><li>Research</li><li>Ethics</li></ul>
+            <div class="ccard-meta">
+              <span class="ccard-meta-item"><svg class="sym sym-people" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="currentColor" style="stroke:var(--ink);stroke-width:1.5"/></svg>285 members</span>
+              <span class="ccard-meta-item">Active Dec 19</span>
+            </div>
+            <div class="ccard-actions">
+              <span class="btn btn-primary btn-sm is-focus" aria-disabled="true">View community</span>
+              <span class="btn btn-sm is-pressed" aria-disabled="true">Join</span>
+            </div>
+          </div>
+        </article>
+        <p class="ref-note">UV focus ring on View community; Join shown in its pressed offset.</p>
+      </div>
+
+      <div class="ref-item">
+        <p class="ref-label">Joined state (static reference)</p>
+        <article class="ccard" aria-labelledby="ref-joined-title">
+          <div class="ccard-cover cover-game" role="img" aria-label="Geometric cover for Game Dev Guild">
+            <span class="cover-hex" aria-hidden="true"></span>
+            <span class="cover-tile" aria-hidden="true"></span>
+          </div>
+          <div class="ccard-body">
+            <div class="ccard-top">
+              <span class="ccard-icon icon-coral" aria-hidden="true">GD</span>
+              <div class="ccard-title-wrap">
+                <h3 id="ref-joined-title">Game Dev Guild</h3>
+                <p class="ccard-handle">@game-dev</p>
+              </div>
+            </div>
+            <div class="ccard-badges">
+              <span class="vis-badge"><svg class="sym sym-community" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg> Public</span>
+              <span class="sample-chip">Sample</span>
+            </div>
+            <p class="ccard-desc">Small teams, weird prototypes and the long road from jam build to release.</p>
+            <ul class="topic-tags" aria-label="Topics"><li>Games</li><li>Graphics</li><li>Sound</li></ul>
+            <div class="ccard-meta">
+              <span class="ccard-meta-item"><svg class="sym sym-people" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="currentColor" style="stroke:var(--ink);stroke-width:1.5"/></svg>143 members</span>
+              <span class="ccard-meta-item">Active Dec 18</span>
+            </div>
+            <div class="ccard-actions">
+              <span class="btn btn-primary btn-sm" aria-disabled="true">View community</span>
+              <span class="join-state joined">✓ Joined</span>
+            </div>
+          </div>
+        </article>
+        <p class="ref-note">Static state only — no real membership is created in this prototype.</p>
+      </div>
+
+      <div class="ref-item">
+        <p class="ref-label">Pending state (static reference)</p>
+        <article class="ccard" aria-labelledby="ref-pending-title">
+          <div class="ccard-cover cover-fallback-4" role="img" aria-label="Geometric fallback cover for Mobile Craft">
+            <span class="cover-hex" aria-hidden="true"></span>
+            <span class="cover-tile" aria-hidden="true"></span>
+          </div>
+          <div class="ccard-body">
+            <div class="ccard-top">
+              <span class="ccard-icon icon-coral" aria-hidden="true">MC</span>
+              <div class="ccard-title-wrap">
+                <h3 id="ref-pending-title">Mobile Craft</h3>
+                <p class="ccard-handle">@mobile-craft</p>
+              </div>
+            </div>
+            <div class="ccard-badges">
+              <span class="vis-badge"><svg class="sym sym-community" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg> Public</span>
+              <span class="sample-chip">Sample</span>
+            </div>
+            <p class="ccard-desc">Native and cross-platform mobile work, from first sketch to store release.</p>
+            <ul class="topic-tags" aria-label="Topics"><li>Mobile</li><li>iOS</li><li>Android</li></ul>
+            <div class="ccard-meta">
+              <span class="ccard-meta-item"><svg class="sym sym-people" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="currentColor" style="stroke:var(--ink);stroke-width:1.5"/></svg>88 members</span>
+              <span class="ccard-meta-item">Active Dec 8</span>
+            </div>
+            <div class="ccard-actions">
+              <span class="btn btn-primary btn-sm" aria-disabled="true">View community</span>
+              <span class="join-state pending">Pending</span>
+            </div>
+          </div>
+        </article>
+        <p class="ref-note">Static state only — never shown as a successful join.</p>
+      </div>
+
+      <div class="ref-item">
+        <p class="ref-label">Loading skeleton</p>
+        <article class="ccard skeleton-card" aria-busy="true" aria-label="Loading community card">
+          <div class="skeleton-cover" aria-hidden="true"></div>
+          <div class="skeleton-body" aria-hidden="true">
+            <div class="skeleton-row">
+              <span class="skeleton-icon"></span>
+              <div class="skeleton-stack">
+                <span class="skeleton-line w-60"></span>
+                <span class="skeleton-line w-40"></span>
+              </div>
+            </div>
+            <span class="skeleton-line w-90"></span>
+            <span class="skeleton-line w-75"></span>
+            <div class="skeleton-tags"><span class="skeleton-tag"></span><span class="skeleton-tag"></span><span class="skeleton-tag"></span></div>
+            <div class="skeleton-actions"><span class="skeleton-btn"></span><span class="skeleton-btn"></span></div>
+          </div>
+        </article>
+        <p class="ref-note">Preserves cover, title, description, tags and action geometry; static, no shimmer.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ref-section" aria-labelledby="ref-featured-h">
+    <span class="section-kicker">Featured</span>
+    <h2 id="ref-featured-h">Featured card</h2>
+    <p class="ref-intro">Used sparingly for editorial placement, never as the default grid card. Larger cover and display title; same content fields and actions.</p>
+    <div class="ref-grid">
+      <div class="ref-item ref-featured">
+        <p class="ref-label">Featured · public community</p>
+        <article class="fcard" aria-labelledby="ref-feat-title">
+          <div class="fcard-cover cover-open-source" role="img" aria-label="Geometric cover for Open Source">
+            <span class="cover-hex" aria-hidden="true"></span>
+            <span class="cover-tile" aria-hidden="true"></span>
+          </div>
+          <div class="ccard-body">
+            <div class="ccard-top">
+              <span class="ccard-icon icon-lime" aria-hidden="true">OS</span>
+              <div class="ccard-title-wrap">
+                <h3 id="ref-feat-title">Open Source</h3>
+                <p class="ccard-handle">@open-source</p>
+              </div>
+            </div>
+            <div class="ccard-badges">
+              <span class="vis-badge"><svg class="sym sym-community" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg> Public</span>
+              <span class="featured-badge">Featured</span>
+              <span class="sample-chip">Sample</span>
+            </div>
+            <p class="ccard-desc">Building in the open. Sharing knowledge, tools and ideas without unnecessary barriers.</p>
+            <ul class="topic-tags" aria-label="Topics"><li>Open Source</li><li>Community</li><li>Tools</li></ul>
+            <div class="ccard-meta">
+              <span class="ccard-meta-item"><svg class="sym sym-people" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="currentColor" style="stroke:var(--ink);stroke-width:1.5"/></svg>340 members</span>
+              <span class="ccard-meta-item">Active Dec 18</span>
+            </div>
+            <div class="ccard-actions">
+              <span class="btn btn-primary btn-sm" aria-disabled="true">View community</span>
+              <span class="btn btn-sm" aria-disabled="true">Join</span>
+            </div>
+          </div>
+        </article>
+        <p class="ref-note">Featured placement is editorial, not a ranking or popularity claim.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ref-section" aria-labelledby="ref-compact-h">
+    <span class="section-kicker">Compact</span>
+    <h2 id="ref-compact-h">Compact card</h2>
+    <p class="ref-intro">For secondary areas, side panels and recommendations — not the default Explore grid. Icon, name, handle, short description, up to 2 lines, and a single View link; no cover.</p>
+    <div class="compact-stack">
+      <article class="compact-card" aria-labelledby="ref-compact-1">
+        <span class="ccard-icon icon-lime" aria-hidden="true">OS</span>
+        <div class="compact-card-body">
+          <h3 id="ref-compact-1">Open Source</h3>
+          <p class="ccard-handle">@open-source</p>
+          <p class="ccard-desc">Building in the open. Sharing knowledge, tools and ideas without unnecessary barriers.</p>
+          <ul class="topic-tags" aria-label="Topics"><li>Open Source</li><li>Community</li></ul>
+          <span class="compact-card-link" aria-disabled="true">View community →</span>
+        </div>
+      </article>
+      <article class="compact-card" aria-labelledby="ref-compact-2">
+        <span class="ccard-icon icon-coral" aria-hidden="true">DS</span>
+        <div class="compact-card-body">
+          <h3 id="ref-compact-2">Design Systems Guild</h3>
+          <p class="ccard-handle">@design-systems</p>
+          <p class="ccard-desc">Tokens, components and the messy human work of keeping interfaces consistent.</p>
+          <ul class="topic-tags" aria-label="Topics"><li>Design</li><li>Frontend</li></ul>
+          <span class="compact-card-link" aria-disabled="true">View community →</span>
+        </div>
+      </article>
+      <article class="compact-card" aria-labelledby="ref-compact-3">
+        <span class="ccard-icon icon-ink" aria-hidden="true">QM</span>
+        <div class="compact-card-body">
+          <h3 id="ref-compact-3">Quiet Makers</h3>
+          <p class="ccard-handle">@quiet-makers</p>
+          <p class="ccard-desc ccard-desc--empty">No description yet.</p>
+          <span class="compact-card-link" aria-disabled="true">View community →</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="ref-section" aria-labelledby="ref-states-h">
+    <span class="section-kicker">States</span>
+    <h2 id="ref-states-h">Empty, error and access states</h2>
+    <p class="ref-intro">Plain-language, contextual recovery. These are static examples of the copy and structure; Explore demonstrates the live empty state when a search has no matches.</p>
+    <div class="ref-grid">
+      <div class="state-panel" aria-labelledby="ref-empty-h">
+        <span class="empty-state-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="44" height="44"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+        <h3 id="ref-empty-h">No public communities match your search.</h3>
+        <p>Try a different name, handle or topic. Private communities never appear in Explore — they stay visible to members and invited people.</p>
+        <a class="btn btn-primary btn-sm" href="explore.html">Try the live Explore filters →</a>
+      </div>
+      <div class="state-panel state-error" aria-labelledby="ref-error-h">
+        <span class="state-icon" aria-hidden="true">!</span>
+        <h3 id="ref-error-h">We couldn't load communities.</h3>
+        <p>Check your connection and try again. If it keeps happening, come back in a few minutes.</p>
+        <div><span class="btn btn-primary btn-sm" aria-disabled="true">Try again</span></div>
+        <p class="ref-note">Recovery copy example — no network request exists in this static prototype.</p>
+      </div>
+      <div class="state-panel state-permission" aria-labelledby="ref-permission-h">
+        <span class="state-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span>
+        <h3 id="ref-permission-h">This community is private.</h3>
+        <p>Private communities are not listed on Explore. They stay visible to members and invited people — ask a member for an invitation or check your invitations.</p>
+        <div><a class="btn btn-sm" href="explore.html">Back to Explore</a></div>
+      </div>
+    </div>
+  </section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <span class="footer-tagline">Build. Contribute. Never Give Up.</span>
+    <span class="copyright">© 2026 Makenai. Early development.</span>
+  </div>
+</footer>
+<script src="../shared/menu.js"></script>
+</body>
+</html>

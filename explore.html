@@ -35,45 +35,92 @@
   </nav>
 </header>
 <main id="main-content">
-<div class="page-head">
-  <span class="section-kicker">Phase 2 preview · Sample content</span>
+<div class="page-head explore-head">
+  <span class="section-kicker">Explore 2.2 · Communities · Sample data</span>
   <h1 class="page-title">Explore <span class="hl">communities.</span></h1>
-  <p class="page-sub">Browse public communities by category. Private communities never appear here — they are visible only to their members. Counts below are sample data.</p>
+  <p class="page-sub">Discover public communities by name, topic or focus. Private communities are not listed here; they stay visible to members and invited people. Every community, count and activity below is sample data.</p>
+  <nav class="entity-nav" aria-label="Explore entity type">
+    <a class="entity-tab is-active" href="explore.html" aria-current="page">Communities</a>
+    <span class="entity-tab is-disabled" aria-disabled="true">Projects <span class="entity-soon">Soon</span></span>
+    <span class="entity-tab is-disabled" aria-disabled="true">People <span class="entity-soon">Soon</span></span>
+  </nav>
+  <p class="entity-note">Projects and People discovery are planned for a later Explore iteration.</p>
 </div>
-<form class="search-row" role="search" aria-label="Search communities">
-  <input class="search-input" type="search" placeholder="Search public communities, topics, people…" aria-label="Search public communities">
-  <button class="btn btn-primary" type="submit">Search</button>
-</form>
-<div class="explore-wrap">
-  <div class="featured-row">
-    <a class="feat-card feat-uv sym-on-uv" href="community.html">
-      <span class="sym-label"><svg class="sym sym-community" viewBox="0 0 24 24" aria-hidden="true" style="font-size:26px"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg> Featured · Public community</span>
-      <h2>Open Source</h2>
-      <p>Building in the open. Sharing knowledge, tools and ideas without unnecessary barriers.</p>
-      <span class="cat-count">Demo counts: 12 communities · 340 members</span>
-    </a>
-    <a class="feat-card feat-lime" href="#">
-      <span class="sym-label"><svg class="sym sym-community" viewBox="0 0 24 24" aria-hidden="true" style="font-size:26px"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg> Featured · Public community</span>
-      <h2>AI &amp; Machine Learning</h2>
-      <p>Accessible AI, explored by its creators. Research notes, experiments and honest discussion.</p>
-      <span class="cat-count">Demo counts: 9 communities · 285 members</span>
-    </a>
+
+<section class="explore-tools" aria-labelledby="explore-tools-h">
+  <h2 id="explore-tools-h" class="visually-hidden">Search and filter public communities</h2>
+  <form class="explore-toolbar" id="community-search-form" role="search" aria-label="Search and filter public communities">
+    <div class="toolbar-field toolbar-field--search">
+      <label for="community-search">Search</label>
+      <div class="search-field">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M15.5 15.5 L21 21" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <input class="search-input" id="community-search" name="q" type="search" placeholder="Name, handle or description" autocomplete="off" spellcheck="false">
+      </div>
+    </div>
+    <div class="toolbar-field">
+      <label for="topic-filter">Topic</label>
+      <div class="select-wrap">
+        <select class="filter-select" id="topic-filter" name="topic">
+          <option value="all">All topics</option>
+        </select>
+      </div>
+    </div>
+    <div class="toolbar-field">
+      <label for="sort-filter">Sort by</label>
+      <div class="select-wrap">
+        <select class="filter-select" id="sort-filter" name="sort">
+          <option value="popular">Popular</option>
+          <option value="newest">Newest</option>
+          <option value="active">Recently active</option>
+        </select>
+      </div>
+    </div>
+    <div class="toolbar-actions">
+      <button class="btn btn-primary" type="submit">Search</button>
+      <button class="btn btn-sm filter-clear" type="button" id="clear-filters" disabled>Clear filters</button>
+    </div>
+  </form>
+  <div class="explore-status">
+    <p class="result-count" id="result-count" role="status" aria-live="polite" tabindex="-1">Loading sample communities…</p>
+    <p class="demo-note">Sample data only — search, filters and sorting run in your browser. No backend is connected.</p>
   </div>
-  <h2 style="font-family:var(--font-display);font-size:22px;text-transform:uppercase;margin:0 0 12px">All categories</h2>
-  <p class="demo-note" style="margin:0 0 12px">Category counts are sample data, not live totals.</p>
-  <ul class="cat-list" aria-label="Community categories">
-    <li><span aria-hidden="true"><svg class="sym sym-community" viewBox="0 0 24 24" style="font-size:24px"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg></span><span class="cat-name"><a href="community.html">Open Source</a></span><span class="cat-count">12 communities · 340 members</span><a class="id-chip cat-join" href="community.html">Open</a></li>
-    <li><span aria-hidden="true"><svg class="sym sym-community" viewBox="0 0 24 24" style="font-size:24px"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg></span><span class="cat-name"><a href="#">AI &amp; Machine Learning</a></span><span class="cat-count">9 communities · 285 members</span><a class="id-chip cat-join" href="#">Open</a></li>
-    <li><span aria-hidden="true"><svg class="sym sym-community" viewBox="0 0 24 24" style="font-size:24px"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg></span><span class="cat-name"><a href="#">Web Development</a></span><span class="cat-count">14 communities · 512 members</span><a class="id-chip cat-join" href="#">Open</a></li>
-    <li><span aria-hidden="true"><svg class="sym sym-community" viewBox="0 0 24 24" style="font-size:24px"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg></span><span class="cat-name"><a href="#">Mobile</a></span><span class="cat-count">5 communities · 120 members</span><a class="id-chip cat-join" href="#">Open</a></li>
-    <li><span aria-hidden="true"><svg class="sym sym-community" viewBox="0 0 24 24" style="font-size:24px"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg></span><span class="cat-name"><a href="#">Data</a></span><span class="cat-count">4 communities · 96 members</span><a class="id-chip cat-join" href="#">Open</a></li>
-    <li><span aria-hidden="true"><svg class="sym sym-community" viewBox="0 0 24 24" style="font-size:24px"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg></span><span class="cat-name"><a href="#">DevOps &amp; Cloud</a></span><span class="cat-count">6 communities · 150 members</span><a class="id-chip cat-join" href="#">Open</a></li>
-    <li><span aria-hidden="true"><svg class="sym sym-community" viewBox="0 0 24 24" style="font-size:24px"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg></span><span class="cat-name"><a href="#">Security</a></span><span class="cat-count">3 communities · 74 members</span><a class="id-chip cat-join" href="#">Open</a></li>
-    <li><span aria-hidden="true"><svg class="sym sym-community" viewBox="0 0 24 24" style="font-size:24px"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg></span><span class="cat-name"><a href="#">Design</a></span><span class="cat-count">5 communities · 130 members</span><a class="id-chip cat-join" href="#">Open</a></li>
-    <li><span aria-hidden="true"><svg class="sym sym-community" viewBox="0 0 24 24" style="font-size:24px"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg></span><span class="cat-name"><a href="#">Education</a></span><span class="cat-count">7 communities · 210 members</span><a class="id-chip cat-join" href="#">Open</a></li>
-    <li><span aria-hidden="true"><svg class="sym sym-community" viewBox="0 0 24 24" style="font-size:24px"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg></span><span class="cat-name"><a href="#">Hardware &amp; IoT</a></span><span class="cat-count">3 communities · 66 members</span><a class="id-chip cat-join" href="#">Open</a></li>
-    <li><span aria-hidden="true"><svg class="sym sym-community" viewBox="0 0 24 24" style="font-size:24px"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg></span><span class="cat-name"><a href="#">Other</a></span><span class="cat-count">2 communities · 40 members</span><a class="id-chip cat-join" href="#">Open</a></li>
-  </ul>
+  <noscript><p class="demo-note">This prototype needs JavaScript to render the sample community grid.</p></noscript>
+</section>
+
+<div class="explore-wrap explore-22">
+  <section class="featured-section" id="featured-section" aria-labelledby="featured-h">
+    <div class="section-head section-head--compact">
+      <div>
+        <span class="section-kicker">Featured</span>
+        <h2 id="featured-h">Featured communities</h2>
+      </div>
+      <p class="section-aside">Editorial placement in this sample set — not a ranking.</p>
+    </div>
+    <div class="featured-grid" id="featured-grid"></div>
+  </section>
+
+  <section class="all-communities" aria-labelledby="all-communities-h">
+    <div class="section-head section-head--compact">
+      <div>
+        <span class="section-kicker">Public only</span>
+        <h2 id="all-communities-h">All public communities</h2>
+      </div>
+      <p class="section-aside">Private communities stay visible to members and invited people only.</p>
+    </div>
+    <div class="community-grid" id="community-grid"></div>
+    <p class="grid-note" id="grid-note" hidden>No additional communities match — the matching communities are featured above.</p>
+    <div class="empty-state" id="empty-state" hidden>
+      <span class="empty-state-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="64" height="64"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+      <h3>No public communities match your search.</h3>
+      <p>Try a different name, handle or topic. Private communities never appear in Explore — they stay visible to members and invited people.</p>
+      <button class="btn btn-primary" type="button" id="empty-clear">Clear search and filters</button>
+    </div>
+    <div class="load-more-wrap" id="load-more-wrap" hidden>
+      <button class="btn btn-lime" type="button" id="load-more">Load more communities</button>
+      <p class="demo-note" id="load-more-note"></p>
+    </div>
+    <p class="card-reference-link"><a href="community-cards.html">Community card states — design reference →</a></p>
+  </section>
 </div>
 </main>
 <footer class="site-footer">
@@ -83,5 +130,6 @@
   </div>
 </footer>
 <script src="../shared/menu.js"></script>
+<script src="explore.js"></script>
 </body>
 </html>
