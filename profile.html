@@ -3,10 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>Ayse (@ayse) on Makenai</title>
 <meta name="description" content="View Ayse's profile on Makenai.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
+<script src="theme.js"></script>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -14,11 +16,24 @@
 <header class="site-header">
   <div class="site-header-inner">
     <a class="brand" href="landing.html" aria-label="Makenai home"><span class="brand-mark" aria-hidden="true">M</span>Makenai</a>
-    <nav class="site-nav" aria-label="Primary navigation"><a href="landing.html#vision">Vision</a><a href="landing.html#ecosystem">Ecosystem</a><a href="explore.html">Explore</a><a href="brand.html">Brand</a></nav>
-    <div class="header-actions"><a class="btn btn-sm" href="https://github.com/pymhes/makenai" rel="noreferrer">GitHub ↗</a><a class="btn btn-sm" href="#">Sign in</a><a class="btn btn-primary btn-sm" href="#">Start a community</a></div>
-    <button class="btn btn-sm menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-navigation">Menu</button>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="landing.html#vision">Vision</a><a href="landing.html#ecosystem">Ecosystem</a><a href="landing.html#product">Product</a><a href="explore.html">Explore</a><a href="brand.html">Brand</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-sm" href="https://github.com/pymhes/makenai" rel="noreferrer">GitHub ↗</a>
+      <a class="btn btn-sm" href="#">Sign in</a>
+      <a class="btn btn-primary btn-sm" href="#">Create account</a>
+    </div>
+    <button class="btn btn-sm theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode">
+      <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M12 3 A9 9 0 0 0 12 21 Z" fill="currentColor"/></svg>
+      <span data-theme-label>Dark</span>
+    </button>
+    <button class="btn btn-sm menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-navigation">Menu</button>
   </div>
-  <nav class="mobile-nav" id="mobile-navigation" hidden aria-label="Mobile navigation"><a href="landing.html#vision">Vision</a><a href="landing.html#ecosystem">Ecosystem</a><a href="explore.html">Explore</a><a href="brand.html">Brand</a><a class="btn btn-primary" href="#">Start a community</a></nav>
+  <nav class="mobile-nav" id="mobile-navigation" hidden aria-label="Mobile navigation">
+    <a href="landing.html#vision">Vision</a><a href="landing.html#ecosystem">Ecosystem</a><a href="landing.html#product">Product</a><a href="explore.html">Explore</a><a href="brand.html">Brand</a>
+    <a class="btn btn-primary" href="#">Create account</a>
+  </nav>
 </header>
 <main id="main-content">
 <div class="profile-wrap">
@@ -29,8 +44,8 @@
       <p class="profile-handle">@ayse</p>
       <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">
         <span class="id-chip"><svg class="sym sym-community" viewBox="0 0 24 24" aria-hidden="true" style="font-size:16px"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg> Maintainer · Open Source</span>
-        <span class="id-chip"><svg class="sym sym-people" viewBox="0 0 24 24" aria-hidden="true" style="font-size:16px"><circle cx="12" cy="12" r="9" fill="currentColor" stroke="#191623" stroke-width="1.5"/></svg> Member since 2026</span>
-        <span class="demo-flag">örnek profil</span>
+        <span class="id-chip"><svg class="sym sym-people" viewBox="0 0 24 24" aria-hidden="true" style="font-size:16px"><circle cx="12" cy="12" r="9" fill="currentColor" style="stroke:var(--ink)" stroke-width="1.5"/></svg> Member since 2026</span>
+        <span class="demo-flag">Sample profile</span>
       </div>
     </div>
     <a class="btn btn-primary join-btn" href="#" style="margin-left:auto">Follow</a>
@@ -43,17 +58,17 @@
     </ul>
   </section>
   <section class="profile-section" aria-labelledby="projects-h">
-    <h2 id="projects-h"><svg class="sym sym-project" viewBox="0 0 24 24" aria-hidden="true" style="font-size:18px"><rect x="6" y="6" width="12" height="12" transform="rotate(45 12 12)" fill="currentColor" stroke="#191623" stroke-width="1.5"/></svg> Projects</h2>
+    <h2 id="projects-h"><svg class="sym sym-project" viewBox="0 0 24 24" aria-hidden="true" style="font-size:18px"><rect x="6" y="6" width="12" height="12" transform="rotate(45 12 12)" fill="currentColor" style="stroke:var(--ink)" stroke-width="1.5"/></svg> Projects</h2>
     <ul class="cat-list">
-      <li><span aria-hidden="true"><svg class="sym sym-project" viewBox="0 0 24 24" style="font-size:22px"><rect x="6" y="6" width="12" height="12" transform="rotate(45 12 12)" fill="currentColor" stroke="#191623" stroke-width="1.5"/></svg></span><span class="cat-name"><a href="#">open-issues-triage-bot</a></span><span class="cat-count">MIT · updated Dec 19</span><a class="id-chip cat-join" href="#">Open</a></li>
-      <li><span aria-hidden="true"><svg class="sym sym-project" viewBox="0 0 24 24" style="font-size:22px"><rect x="6" y="6" width="12" height="12" transform="rotate(45 12 12)" fill="currentColor" stroke="#191623" stroke-width="1.5"/></svg></span><span class="cat-name"><a href="#">community-notes</a></span><span class="cat-count">AGPL · updated Dec 12</span><a class="id-chip cat-join" href="#">Open</a></li>
+      <li><span aria-hidden="true"><svg class="sym sym-project" viewBox="0 0 24 24" style="font-size:22px"><rect x="6" y="6" width="12" height="12" transform="rotate(45 12 12)" fill="currentColor" style="stroke:var(--ink)" stroke-width="1.5"/></svg></span><span class="cat-name"><a href="#">open-issues-triage-bot</a></span><span class="cat-count">MIT · updated Dec 19</span><a class="id-chip cat-join" href="#">Open</a></li>
+      <li><span aria-hidden="true"><svg class="sym sym-project" viewBox="0 0 24 24" style="font-size:22px"><rect x="6" y="6" width="12" height="12" transform="rotate(45 12 12)" fill="currentColor" style="stroke:var(--ink)" stroke-width="1.5"/></svg></span><span class="cat-name"><a href="#">community-notes</a></span><span class="cat-count">AGPL · updated Dec 12</span><a class="id-chip cat-join" href="#">Open</a></li>
     </ul>
   </section>
   <section class="profile-section" aria-labelledby="activity-h2">
     <h2 id="activity-h2">Recent activity</h2>
     <ul class="feed">
-      <li><span class="feed-ic" aria-hidden="true"><svg class="sym sym-project" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" transform="rotate(45 12 12)" fill="currentColor" stroke="#191623" stroke-width="1.5"/></svg></span><div class="feed-body"><b>published</b> "open-issues-triage-bot"<p>Open Source community</p></div><time datetime="2026-12-19">DEC 19</time></li>
-      <li><span class="feed-ic" aria-hidden="true"><svg class="sym sym-idea" viewBox="0 0 24 24"><path d="M12 3 L22 21 H2 Z" fill="currentColor" stroke="#191623" stroke-width="1.5"/></svg></span><div class="feed-body"><b>started a discussion</b><p>"License choices for small tools"</p></div><time datetime="2026-12-17">DEC 17</time></li>
+      <li><span class="feed-ic" aria-hidden="true"><svg class="sym sym-project" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" transform="rotate(45 12 12)" fill="currentColor" style="stroke:var(--ink)" stroke-width="1.5"/></svg></span><div class="feed-body"><b>published</b> "open-issues-triage-bot"<p>Open Source community</p></div><time datetime="2026-12-19">DEC 19</time></li>
+      <li><span class="feed-ic" aria-hidden="true"><svg class="sym sym-idea" viewBox="0 0 24 24"><path d="M12 3 L22 21 H2 Z" fill="currentColor" style="stroke:var(--ink)" stroke-width="1.5"/></svg></span><div class="feed-body"><b>started a discussion</b><p>"License choices for small tools"</p></div><time datetime="2026-12-17">DEC 17</time></li>
     </ul>
   </section>
   <section class="profile-section" aria-labelledby="links-h">

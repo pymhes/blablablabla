@@ -3,9 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>Open Source — Community — Makenai</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
+<script src="theme.js"></script>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -13,56 +15,69 @@
 <header class="site-header">
   <div class="site-header-inner">
     <a class="brand" href="landing.html" aria-label="Makenai home"><span class="brand-mark" aria-hidden="true">M</span>Makenai</a>
-    <nav class="site-nav" aria-label="Primary navigation"><a href="landing.html#vision">Vision</a><a href="landing.html#ecosystem">Ecosystem</a><a href="explore.html">Explore</a><a href="brand.html">Brand</a></nav>
-    <div class="header-actions"><a class="btn btn-sm" href="https://github.com/pymhes/makenai" rel="noreferrer">GitHub ↗</a><a class="btn btn-sm" href="#">Sign in</a><a class="btn btn-primary btn-sm" href="#">Start a community</a></div>
-    <button class="btn btn-sm menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-navigation">Menu</button>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="landing.html#vision">Vision</a><a href="landing.html#ecosystem">Ecosystem</a><a href="landing.html#product">Product</a><a href="explore.html">Explore</a><a href="brand.html">Brand</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-sm" href="https://github.com/pymhes/makenai" rel="noreferrer">GitHub ↗</a>
+      <a class="btn btn-sm" href="#">Sign in</a>
+      <a class="btn btn-primary btn-sm" href="#">Create account</a>
+    </div>
+    <button class="btn btn-sm theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode">
+      <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M12 3 A9 9 0 0 0 12 21 Z" fill="currentColor"/></svg>
+      <span data-theme-label>Dark</span>
+    </button>
+    <button class="btn btn-sm menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-navigation">Menu</button>
   </div>
-  <nav class="mobile-nav" id="mobile-navigation" hidden aria-label="Mobile navigation"><a href="landing.html#vision">Vision</a><a href="landing.html#ecosystem">Ecosystem</a><a href="explore.html">Explore</a><a href="brand.html">Brand</a><a class="btn btn-primary" href="#">Start a community</a></nav>
+  <nav class="mobile-nav" id="mobile-navigation" hidden aria-label="Mobile navigation">
+    <a href="landing.html#vision">Vision</a><a href="landing.html#ecosystem">Ecosystem</a><a href="landing.html#product">Product</a><a href="explore.html">Explore</a><a href="brand.html">Brand</a>
+    <a class="btn btn-primary" href="#">Create account</a>
+  </nav>
 </header>
 <main id="main-content">
 <div class="community-hero">
   <div>
     <a class="breadcrumb" href="explore.html">← EXPLORE / OPEN SOURCE</a>
-    <h1>Open <span style="background:var(--lime);padding:0 12px;border:var(--outline);border-radius:16px;display:inline-block;transform:rotate(-1deg)">Source</span>
-    <svg class="sym sym-community" viewBox="0 0 24 24" aria-hidden="true" style="font-size:0.75em;margin-left:10px"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg></h1>
+    <h1>Open <span class="hl-lime">Source</span> <svg class="sym sym-community" viewBox="0 0 24 24" aria-hidden="true" style="font-size:0.75em;margin-left:10px"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg></h1>
     <p class="page-sub">Building in the open. Sharing knowledge, tools and ideas without unnecessary barriers.</p>
     <div class="stat-row">
-      <span class="stat"><b><svg class="sym sym-people" viewBox="0 0 24 24" aria-hidden="true" style="font-size:20px"><circle cx="12" cy="12" r="9" fill="currentColor" stroke="#191623" stroke-width="1.5"/></svg> 340</b><span>Members (demo)</span></span>
-      <span class="stat"><b><svg class="sym sym-project" viewBox="0 0 24 24" aria-hidden="true" style="font-size:20px"><rect x="6" y="6" width="12" height="12" transform="rotate(45 12 12)" fill="currentColor" stroke="#191623" stroke-width="1.5"/></svg> 12</b><span>Projects (demo)</span></span>
+      <span class="stat"><b><svg class="sym sym-people" viewBox="0 0 24 24" aria-hidden="true" style="font-size:20px"><circle cx="12" cy="12" r="9" fill="currentColor" style="stroke:var(--ink)" stroke-width="1.5"/></svg> 340</b><span>Members (demo)</span></span>
+      <span class="stat"><b><svg class="sym sym-project" viewBox="0 0 24 24" aria-hidden="true" style="font-size:20px"><rect x="6" y="6" width="12" height="12" transform="rotate(45 12 12)" fill="currentColor" style="stroke:var(--ink)" stroke-width="1.5"/></svg> 12</b><span>Projects (demo)</span></span>
       <span class="stat"><b>Public</b><span>Visibility</span></span>
     </div>
   </div>
   <div style="display:flex;flex-direction:column;gap:10px">
     <a class="btn btn-primary join-btn" href="#">Join community</a>
     <a class="btn btn-lime join-btn" href="#">Follow updates</a>
-    <span class="demo-flag">örnek içerik — demo data</span>
+    <span class="demo-flag">Sample content — demo data</span>
   </div>
 </div>
 <div class="community-body">
   <section aria-labelledby="activity-h">
     <h2 id="activity-h" class="page-title" style="font-size:30px">Project updates</h2>
     <ul class="feed" style="margin-bottom:36px">
-      <li><span class="feed-ic" aria-hidden="true"><svg class="sym sym-project" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" transform="rotate(45 12 12)" fill="currentColor" stroke="#191623" stroke-width="1.5"/></svg></span><div class="feed-body"><b>ayse</b> published a project<p>"open-issues-triage-bot" · MIT</p></div><time datetime="2026-12-19">DEC 19</time></li>
-      <li><span class="feed-ic" aria-hidden="true"><svg class="sym sym-idea" viewBox="0 0 24 24"><path d="M12 3 L22 21 H2 Z" fill="currentColor" stroke="#191623" stroke-width="1.5"/></svg></span><div class="feed-body"><b>mkaya</b> started a discussion<p>"License choices for small tools" · 4 replies</p></div><time datetime="2026-12-17">DEC 17</time></li>
-      <li><span class="feed-ic" aria-hidden="true"><svg class="sym sym-people" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="currentColor" stroke="#191623" stroke-width="1.5"/></svg></span><div class="feed-body"><b>deniz</b> joined the community<p>Welcome thread opened</p></div><time datetime="2026-12-18">DEC 18</time></li>
+      <li><span class="feed-ic" aria-hidden="true"><svg class="sym sym-project" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" transform="rotate(45 12 12)" fill="currentColor" style="stroke:var(--ink)" stroke-width="1.5"/></svg></span><div class="feed-body"><b>ayse</b> published a project<p>"open-issues-triage-bot" · MIT</p></div><time datetime="2026-12-19">DEC 19</time></li>
+      <li><span class="feed-ic" aria-hidden="true"><svg class="sym sym-people" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="currentColor" style="stroke:var(--ink)" stroke-width="1.5"/></svg></span><div class="feed-body"><b>deniz</b> joined the community<p>Welcome thread opened</p></div><time datetime="2026-12-18">DEC 18</time></li>
+      <li><span class="feed-ic" aria-hidden="true"><svg class="sym sym-idea" viewBox="0 0 24 24"><path d="M12 3 L22 21 H2 Z" fill="currentColor" style="stroke:var(--ink)" stroke-width="1.5"/></svg></span><div class="feed-body"><b>mkaya</b> started a discussion<p>"License choices for small tools" · 4 replies</p></div><time datetime="2026-12-17">DEC 17</time></li>
       <li><span class="feed-ic" aria-hidden="true"><svg class="sym sym-community" viewBox="0 0 24 24"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg></span><div class="feed-body"><b>baran</b> updated the community guidelines<p>Contribution rules clarified</p></div><time datetime="2026-12-15">DEC 15</time></li>
     </ul>
     <h2 class="page-title" style="font-size:30px;margin-top:8px">Members</h2>
+    <p class="demo-note" style="margin:0 0 10px">Sample members — demo data.</p>
     <ul class="cat-list" aria-label="Sample members">
       <li><span class="av av-lime" aria-hidden="true">A</span><span class="cat-name"><a href="profile.html">@ayse</a></span><span class="cat-count">maintainer</span><a class="id-chip cat-join" href="profile.html">View</a></li>
       <li><span class="av av-uv" aria-hidden="true">D</span><span class="cat-name"><a href="#">@deniz</a></span><span class="cat-count">contributor</span><a class="id-chip cat-join" href="#">View</a></li>
       <li><span class="av av-coral" aria-hidden="true">M</span><span class="cat-name"><a href="#">@mkaya</a></span><span class="cat-count">contributor</span><a class="id-chip cat-join" href="#">View</a></li>
       <li><span class="av av-ink" aria-hidden="true">B</span><span class="cat-name"><a href="#">@baran</a></span><span class="cat-count">member</span><a class="id-chip cat-join" href="#">View</a></li>
-      <li><span class="av av-lime" aria-hidden="true">+</span><span class="cat-name"><a href="#">334 more</a></span><span class="cat-count">(demo)</span><a class="id-chip cat-join" href="explore.html">Explore</a></li>
+      <li><span class="av av-lime" aria-hidden="true">+</span><span class="cat-name"><a href="#">334 more members</a></span><span class="cat-count">demo</span><a class="id-chip cat-join" href="explore.html">Explore</a></li>
     </ul>
   </section>
   <aside>
     <div class="sidebar-block">
       <h2><svg class="sym sym-community" viewBox="0 0 24 24" aria-hidden="true" style="font-size:18px"><path d="M12 2 L21 7 V17 L12 22 L3 17 V7 Z" fill="currentColor"/></svg> About</h2>
-      <p>The Open Source community is where Makenai's foundation lives: tools, agreements and shared knowledge, visible to everyone.</p>
+      <p>Open Source is a public community: anyone can discover this page and join. A private community has the same structure, but it is visible only to its members.</p>
     </div>
     <div class="sidebar-block">
-      <h2><svg class="sym sym-idea" viewBox="0 0 24 24" aria-hidden="true" style="font-size:18px"><path d="M12 3 L22 21 H2 Z" fill="currentColor" stroke="#191623" stroke-width="1.5"/></svg> Discussions</h2>
+      <h2><svg class="sym sym-idea" viewBox="0 0 24 24" aria-hidden="true" style="font-size:18px"><path d="M12 3 L22 21 H2 Z" fill="currentColor" style="stroke:var(--ink)" stroke-width="1.5"/></svg> Discussions</h2>
       <ul>
         <li>"License choices for small tools" · mkaya</li>
         <li>"First 30 days of an open repo" · deniz</li>
