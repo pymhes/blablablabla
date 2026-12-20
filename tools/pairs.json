@@ -1,0 +1,87 @@
+[
+  {
+    "name": "Konsept A — Atölye (paper/ink/forge)",
+    "pairs": [
+      { "label": "Gövde metni: ink/paper", "fg": "#1C1814", "bg": "#F5EFE3", "usage": "normal", "note": "Ana okuma kontrastı" },
+      { "label": "Vurgu/link: forge/paper", "fg": "#A83A16", "bg": "#F5EFE3", "usage": "normal", "note": "Linkler, etiketler, damga" },
+      { "label": "Soluk metin: muted/paper", "fg": "#5E564B", "bg": "#F5EFE3", "usage": "normal", "note": "İkincil metin" },
+      { "label": "Ters blok: paper/ink", "fg": "#F5EFE3", "bg": "#1C1814", "usage": "normal", "note": "Footer, ters bölümler" },
+      { "label": "Koyu blok vurgusu: forge-bright/ink", "fg": "#E8825A", "bg": "#1C1814", "usage": "normal", "note": "Ters bölümlerde vurgu (6.53:1)" },
+      { "label": "Odak halkası: forge/paper (UI)", "fg": "#A83A16", "bg": "#F5EFE3", "usage": "UI", "note": "focus-visible 3:1" }
+    ]
+  },
+  {
+    "name": "Konsept B — Sistem (ink-green/phosphor)",
+    "pairs": [
+      { "label": "Gövde metni: text/bg", "fg": "#E7EDE8", "bg": "#0C100E", "usage": "normal", "note": "Ana okuma kontrastı" },
+      { "label": "Fosfor etiket/link: phosphor/bg", "fg": "#63E6A2", "bg": "#0C100E", "usage": "normal", "note": "Etiketler, linkler" },
+      { "label": "Fosfor/surface", "fg": "#63E6A2", "bg": "#131916", "usage": "normal", "note": "Kart/blok içi" },
+      { "label": "Kehribar uyarı: amber/bg", "fg": "#E9B949", "bg": "#0C100E", "usage": "normal", "note": "Uyarı durumları" },
+      { "label": "Hata: danger/bg", "fg": "#FF6B5E", "bg": "#0C100E", "usage": "normal", "note": "Hata mesajları" },
+      { "label": "Soluk metin: muted/bg", "fg": "#8FA098", "bg": "#0C100E", "usage": "normal", "note": "İkincil metin" },
+      { "label": "Buton: bg-on-phosphor", "fg": "#0C100E", "bg": "#63E6A2", "usage": "normal", "note": "Birincil buton metni" },
+      { "label": "Odak halkası: phosphor/bg (UI)", "fg": "#63E6A2", "bg": "#0C100E", "usage": "UI", "note": "focus-visible 3:1" }
+    ]
+  },
+  {
+    "name": "Konsept C — Mozaik (bone/UV/lime/coral)",
+    "pairs": [
+      { "label": "Gövde metni: ink/bone", "fg": "#191623", "bg": "#F6F1E7", "usage": "normal", "note": "Ana okuma kontrastı" },
+      { "label": "UV buton: white/UV", "fg": "#FFFFFF", "bg": "#5B2EC8", "usage": "normal", "note": "Birincil buton" },
+      { "label": "Lime blok: ink/lime", "fg": "#191623", "bg": "#C9F03B", "usage": "normal", "note": "Rozet/sticker" },
+      { "label": "Coral blok: ink/coral", "fg": "#191623", "bg": "#FF5747", "usage": "normal", "note": "Rozet/vurgu" },
+      { "label": "UV link: UV/bone", "fg": "#5B2EC8", "bg": "#F6F1E7", "usage": "normal", "note": "Linkler" },
+      { "label": "Ters footer: bone/ink", "fg": "#F6F1E7", "bg": "#191623", "usage": "normal", "note": "Footer" },
+      { "label": "Coral metin: coral-deep/bone", "fg": "#C0392B", "bg": "#F6F1E7", "usage": "normal", "note": "Coral vurgu metni koyulaştırılarak AA'ya çekildi" },
+      { "label": "Odak halkası: ink/bone (UI)", "fg": "#191623", "bg": "#F6F1E7", "usage": "UI", "note": "focus-visible 3:1" }
+    ]
+  },
+  {
+    "name": "Konsept C v2 — Mozaik iterasyon 2",
+    "pairs": [
+      { "label": "Demo/meta metni: #55506a/bone", "fg": "#55506a", "bg": "#F6F1E7", "usage": "normal", "note": "cat-count, demo-note, feed time" },
+      { "label": "Demo/meta metni: #55506a/#EFE8D8", "fg": "#55506a", "bg": "#EFE8D8", "usage": "normal", "note": "_odd satır zemini" },
+      { "label": "Placeholder: #6f6a7d/bone", "fg": "#6f6a7d", "bg": "#F6F1E7", "usage": "normal", "note": "search input placeholder" }
+    ]
+  },
+  {
+    "name": "Konsept C v2.1 — Light (yeni + hover/focus)",
+    "pairs": [
+      { "label": "Meta metin/surface: #55506a/#EFE8D8", "fg": "#55506a", "bg": "#EFE8D8", "usage": "normal", "note": "Light surface üzeri meta" },
+      { "label": "Birincil buton hover: white/#4A22AB", "fg": "#FFFFFF", "bg": "#4A22AB", "usage": "normal", "note": "btn-primary:hover" },
+      { "label": "Lime buton hover: ink/#D7F75E", "fg": "#191623", "bg": "#D7F75E", "usage": "normal", "note": "btn-lime:hover" },
+      { "label": "Coral buton hover: ink/#FF6D5D", "fg": "#191623", "bg": "#FF6D5D", "usage": "normal", "note": "btn-coral:hover" },
+      { "label": "Link hover: #B3352A/bone", "fg": "#B3352A", "bg": "#F6F1E7", "usage": "normal", "note": "a:hover, koyulaştırılmış coral-deep" },
+      { "label": "Link hover/surface: #B3352A/#EFE8D8", "fg": "#B3352A", "bg": "#EFE8D8", "usage": "normal", "note": "surface üstü hover" },
+      { "label": "Focus ring/surface: UV/#EFE8D8", "fg": "#5B2EC8", "bg": "#EFE8D8", "usage": "UI", "note": "surface üzeri focus (3:1)" },
+      { "label": "Kart metni: ink/surface", "fg": "#191623", "bg": "#EFE8D8", "usage": "normal", "note": "Explore 2.2 kart notu, etiket, boş durum, state panel" },
+      { "label": "Focus ring/bone: UV/#F6F1E7", "fg": "#5B2EC8", "bg": "#F6F1E7", "usage": "UI", "note": "kart/buton odak halkası (3:1)" },
+      { "label": "Footer focus ring: lime/#191623", "fg": "#C9F03B", "bg": "#191623", "usage": "UI", "note": "footer :focus-visible (3:1)" },
+      { "label": "Mid CTA bağlantı: ink/lime", "fg": "#191623", "bg": "#C9F03B", "usage": "normal", "note": "link-on-bright" }
+    ]
+  },
+  {
+    "name": "Konsept C v2.1 — Dark",
+    "pairs": [
+      { "label": "Gövde metni: bone/#12101A", "fg": "#F6F1E7", "bg": "#12101A", "usage": "normal", "note": "dark ana okuma" },
+      { "label": "Surface metni: bone/#1C1928", "fg": "#F6F1E7", "bg": "#1C1928", "usage": "normal", "note": "dark kart/surface" },
+      { "label": "Muted metin/bg: #BDB6CF/#12101A", "fg": "#BDB6CF", "bg": "#12101A", "usage": "normal", "note": "ikincil metin" },
+      { "label": "Muted metin/surface: #BDB6CF/#1C1928", "fg": "#BDB6CF", "bg": "#1C1928", "usage": "normal", "note": "surface üzeri meta" },
+      { "label": "Link: #A98BFF/#12101A", "fg": "#A98BFF", "bg": "#12101A", "usage": "normal", "note": "dark linkler" },
+      { "label": "Link/surface: #A98BFF/#1C1928", "fg": "#A98BFF", "bg": "#1C1928", "usage": "normal", "note": "surface üstü link/etiket" },
+      { "label": "Link hover: #FF9E8F/#12101A", "fg": "#FF9E8F", "bg": "#12101A", "usage": "normal", "note": "coral-deep dark" },
+      { "label": "Link hover/surface: #FF9E8F/#1C1928", "fg": "#FF9E8F", "bg": "#1C1928", "usage": "normal", "note": "surface üstü hover" },
+      { "label": "Birincil buton: #191623/#A98BFF", "fg": "#191623", "bg": "#A98BFF", "usage": "normal", "note": "UV blok üzeri içerik" },
+      { "label": "Birincil buton hover: #191623/#B9A2FF", "fg": "#191623", "bg": "#B9A2FF", "usage": "normal", "note": "btn-primary:hover" },
+      { "label": "Lime buton hover: #191623/#D7F75E", "fg": "#191623", "bg": "#D7F75E", "usage": "normal", "note": "btn-lime:hover" },
+      { "label": "Coral blok: #191623/#FF6B5A", "fg": "#191623", "bg": "#FF6B5A", "usage": "normal", "note": "coral zemin + ink" },
+      { "label": "Lime blok: #191623/#C9F03B", "fg": "#191623", "bg": "#C9F03B", "usage": "normal", "note": "Explore 2.2 Featured/Joined/btn-lime" },
+      { "label": "Coral hover: #191623/#FF8877", "fg": "#191623", "bg": "#FF8877", "usage": "normal", "note": "btn-coral:hover" },
+      { "label": "Placeholder: #A9A2BC/#12101A", "fg": "#A9A2BC", "bg": "#12101A", "usage": "normal", "note": "search placeholder" },
+      { "label": "Footer: #F6F1E7/#07060D", "fg": "#F6F1E7", "bg": "#07060D", "usage": "normal", "note": "footer + info strip" },
+      { "label": "Footer focus ring: lime/#07060D", "fg": "#C9F03B", "bg": "#07060D", "usage": "UI", "note": "footer :focus-visible (3:1)" },
+      { "label": "Focus ring/bg: #A98BFF/#12101A", "fg": "#A98BFF", "bg": "#12101A", "usage": "UI", "note": "focus-visible (3:1)" },
+      { "label": "Focus ring/surface: #A98BFF/#1C1928", "fg": "#A98BFF", "bg": "#1C1928", "usage": "UI", "note": "surface üstü focus (3:1)" }
+    ]
+  }
+]
